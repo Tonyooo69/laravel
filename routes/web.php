@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::middleware('auth')->group(function () {
     Route::get('/', function () {
-        return view('index');
+        return view('login');
     })->name('home');
 
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
